@@ -9,7 +9,7 @@ Gosto de pensar que aprender sobre automação de teste é como montar um quebra
 Não é simplesmente tirar as peças da caixa e começar a montar. Facilitará se houver o planejamento, para identificar como o quebra cabeça pode ser montado mais rápido.
 Assim é a automação de teste, não é saber escrever scripts vai além, de forma que não é o bastante apenas copiar uma classe e inserir no seu código, é importante ter uma base do por que desta classe ou método.
 
-logo, o nosso desafio começa, identificando todas as classes e métodos utilizados até o presente momento nos códigos do nosso desafio, por que, essa é fácil, porque você quer ir além, quer compreender,quer melhorar cada vez mais, você quer construir seu quebra cabeça sem ausências de peças.
+logo, o nosso desafio começa, identificando todas as classes e métodos utilizados até o presente momento nos códigos do nosso desafio, por que? Essa é fácil, porque você quer ir além, quer compreender,quer melhorar cada vez mais, você quer construir seu quebra cabeça sem ausências de peças.
 
 
 Autor: Adriana Santos de Jesus
