@@ -20,6 +20,7 @@ Tendo este conhecimento prévio, podemos vislumbrar em qual momento o AutoIt ser
 Ao baixar o AutoIt através https://www.autoitscript.com/site/autoit/downloads/ no botão "Download AutoIt", será disponibilizado o Scite que é utilizado para programar o script. Segue um exemplo de script:
 ControlFocus("Abrir", "", "Edit1") --> Este comando põe o foco no campo "Edit1" do pup-up "Abrir"
 ControlSetText("Abrir", "", "Edit1", "C:\Users\Lilo\Desktop\natureza.jpg") --> insere o caminho do arquivo no campo "Edit1"
+
 ControlClick("Abrir", "", "Button1") --> Clica no botão "Button1"
 
 Pronto. Temos um script que pode ser utilizado no Selenium WebDriver. O próximo "post" terá as informações necessárias de como realizar a chamada deste script em uma automatização de testes.
