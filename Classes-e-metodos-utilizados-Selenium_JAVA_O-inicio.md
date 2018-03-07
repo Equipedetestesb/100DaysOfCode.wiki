@@ -14,3 +14,12 @@ logo, o nosso desafio começa, identificando todas as classes e métodos utiliza
 
 Autor: Adriana Santos de Jesus
 
+Atualização 06/03/2018
+
+Vamos começar com um dos principal pacote da automação de teste  org.openqa.selenium onde temos a nossa principal estrela
+a Interface WebDriver e com ela teremos acesso a vários métodos.
+
+Partindo do básico da compreensão: 
+
+Quando escrevemos o driver WebDriver = new FirefoxDriver (); ou driver WebDriver = new ChromeDriver () estamos implementando regras de interface do WebDriver sobre os arquivos de classe de navegador de terceiros exemplo: Firefox e Chrome. Os métodos FirefoxDriver () e ChromeDriver () são definidos nos arquivos da classe FirefoxDriver e ChromeDriver, respectivamente. Esta é uma das maneiras mais simples de explicar por que o WebDriver é uma interface e não uma classe
+
