@@ -1,5 +1,14 @@
 Neste tópico será apresentada uma ferramenta capaz de gerir a compilação, o relatório e a documentação de um projeto de uma informação central. Tal ferramenta é o Apache Maven, que tem como objetivo auxiliar no processo de gerenciamento de dependências e no de build. Para inciar a utilização do Maven basta realizar a sua instalação através do site maven.apache.org/download.cgi, depois de ter feito isso, é só digitar mvn [target] na linha de comando. Alguns sistemas operacionais já te oferecem essa instalação através do macport ou apt-get. 
-A unidade básica de configuração do Maven é um arquivo chamado pom.xml, que deve ficar na raiz do projeto. Ele é um arquivo conhecido como Project Object Model: lá serão declaradas a estrutura, dependências e características do projeto. O pom.xml deve estar localizado na raiz do projeto para poder chamar as targets de build do mesmo. O menor arquivo pom.xml válido contém apenas a identificação do projeto, e uma informação a mais: modelVersion, que é a identificação da versão do arquivo pom.xml e deve ser sempre 4.0.0. A identificação do projeto consiste em três informações:
+A unidade básica de configuração do Maven é um arquivo chamado pom.xml, que deve ficar na raiz do projeto. Ele é um arquivo conhecido como Project Object Model: lá serão declaradas a estrutura, dependências e características do projeto. O pom.xml deve estar localizado na raiz do projeto para poder chamar as targets de build do mesmo. O menor arquivo pom.xml válido é o seguinte:
+
+< project >
+  < modelVersion >4.0.0< /modelVersion >
+  < groupId >br.com.equipebope< /groupId >
+  < artifactId >teste< /artifactId > 
+  < version >1.0< /version >
+< /project >
+
+Que contém apenas a identificação do projeto, e uma informação a mais: modelVersion, que é a identificação da versão do arquivo pom.xml e deve ser sempre 4.0.0. A identificação do projeto consiste em três informações:
 
 groupId: um identificador da empresa/grupo ao qual o projeto pertence. Geralmente o nome do site da empresa/grupo ao contrário. Ex: br.com.grupobope.
 artifactId: o nome do projeto. Ex: teste.
