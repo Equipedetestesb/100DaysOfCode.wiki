@@ -22,16 +22,26 @@ version: a versão atual do projeto. Ex: 1.0-SNAPSHOT.
 O gerenciamento de dependências é feito através da manipulação do arquivo pom, onde ao dizer que bope1j 1.2.15 é uma dependência da sua aplicação é só acrescentar no seu pom as linhas:
 
 < project >
+
 ...
-  <dependencies>
-    <dependency>
-      <groupId>bope1j</groupId>
-      <artifactId>bope1j</artifactId>
-      <version>1.2.15</version>
-    </dependency>
-  </dependencies>
+
+  < dependencies >
+
+    < dependency >
+
+      < groupId >bope1j< /groupId >
+
+      < artifactId >bope1j< /artifactId >
+
+      < version >1.2.15< /version >
+
+    < /dependency >
+
+  < /dependencies >
+
 ...
-</project>
+
+< /project >
 
 Quando necessário, o Maven vai baixar pra você o jar do bope1j 1.2.15, e todas as suas dependências, e vai colocá-las no classpath da sua aplicação durante os builds, testes, etc. Ou seja, você não precisa mais entrar no site do bope1j, baixar um zip com vários jars e ter que procurar quais jars devem ser colocados no classpath!
 
