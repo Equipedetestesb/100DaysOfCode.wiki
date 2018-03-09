@@ -2,7 +2,9 @@ Neste tópico será apresentada uma ferramenta capaz de gerir a compilação, o 
 A unidade básica de configuração do Maven é um arquivo chamado pom.xml, que deve ficar na raiz do projeto. Ele é um arquivo conhecido como Project Object Model: lá serão declaradas a estrutura, dependências e características do projeto. O pom.xml deve estar localizado na raiz do projeto para poder chamar as targets de build do mesmo. O menor arquivo pom.xml válido é o seguinte:
 
 <project>
+
   <modelVersion>4.0.0</modelVersion>
+
   <groupId>br.com.grupobope</groupId>
   <artifactId>teste</artifactId>
   <version>1.0</version>
