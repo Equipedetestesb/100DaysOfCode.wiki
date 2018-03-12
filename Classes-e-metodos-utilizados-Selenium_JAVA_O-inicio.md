@@ -21,5 +21,25 @@ a Interface WebDriver e com ela teremos acesso a vários métodos.
 
 Partindo do básico da compreensão: 
 
-Quando escrevemos o driver WebDriver = new FirefoxDriver (); ou driver WebDriver = new ChromeDriver () estamos implementando regras de interface do WebDriver sobre os arquivos de classe de navegador de terceiros exemplo: Firefox e Chrome. Os métodos FirefoxDriver () e ChromeDriver () são definidos nos arquivos da classe FirefoxDriver e ChromeDriver, respectivamente. Esta é uma das maneiras mais simples de explicar por que o WebDriver é uma interface e não uma classe
+Quando escrevemos o driver WebDriver = new FirefoxDriver (); ou driver WebDriver = new ChromeDriver () estamos implementando regras de interface do WebDriver sobre os arquivos de classe de navegador de terceiros exemplo: Firefox e Chrome. Os métodos FirefoxDriver () e ChromeDriver () são definidos nos arquivos da classe FirefoxDriver e ChromeDriver, respectivamente. Esta é uma das maneiras mais simples de explicar por que o WebDriver é uma interface e não uma classe.
+
+Com a classe Webdriver podemos ter recursos na palma da nossa mão para navegar para um site e realizar algumas operações:
+
+WebDriver.ImeHandler
+WebDriver.Navigation
+WebDriver.Options
+WebDriver.TargetLocator
+WebDriver.Timeouts
+WebDriver.Window
+WebDriverBackedSelenium
+WebDriverBackedSeleniumServlet
+WebDriverCommandProcessor
+WebDriverEventListener
+WebDriverException
+WebDriverHandler
+WebDriverServlet
+WebDriverTestContext
+WebDriverWait
+WebElement
+WebElementHandler 
 
