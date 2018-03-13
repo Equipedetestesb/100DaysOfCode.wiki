@@ -1,0 +1,6 @@
+Qualquer coisa nova exige tempo para adaptação, conciliar a aprendizagem de novas ferramentas ou conceitos requer o desafio da prática, do hábito, um dos pontos é entender porque você quer aprender, por questões da exigência do mercado ou por que você é um eterno curioso, gosta de aprender coisas novas o tempo todo.
+
+Se for por uma questão de mercado, vai exigir uma maior disciplina, qualquer área de TI exige estudo contínuo e com a área de teste não é diferente,muito pelo contrário, o profissional de teste precisa enxergar além e ter inúmeros skill, sabe aquela passagem do filme Kung Fu Panda 3 onde Po está com vários conflitos e ainda precisa se tornar o mestre, então, cai a ficha que cada um é único e no ciclo da vida, somos, filho,aluno, somos vários elementos na roda da vida, assim é no mundo de teste, precisamos nos colocar no lugar de vários profissionais,cliente, analista, desenvolvedor, precisamos ser aluno para aprender e mestres para passar os nossos conhecimentos, automação de teste é um desafio, compreensão da linguagem, framework,IDE,classe,métodos,scripts,ciclo de teste no universo ágil ou tradicional, como visualizamos, é universo de saberes, as palavras chaves: hábito, resiliência.
+Estamos buscando o nosso caminho.
+
+By Adriana Santos.
