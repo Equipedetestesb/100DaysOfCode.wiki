@@ -4,9 +4,11 @@ XPath é um completo mecanismo de pesquisa em arquivos baseados em XML, além do
 
 Por exemplo, precisamos identificar o botão "Enviar" em uma página e verificamos o trecho de código abaixo:
 
-`<div id="grupo" class="col s3" style>
-<div class="row center">
-	<button class="both event green 2" data-blaster="teste">Enviar</button>`
+`<div id="grupo" class="col s3" style>`
+
+`<div class="row center">`
+
+	`<button class="both event green 2" data-blaster="teste">Enviar</button>`
 
 Inicialmente precisamos acessar as ferramentas de desenvolvimento do nosso navegador, neste caso o Chrome, para isso clicamos em [F12].
 Precisamos agora identificar o referido botão, de forma que ele possua uma identificação única na página.
@@ -35,4 +37,4 @@ Porém há outras formas de fazer a busca, como por exemplo, substituíndo o but
 Por enquanto é isso!
 
 By Carlos Peçanha
-Tendo como fonte, o mestre Júlio de Lima
+(Tendo como fonte, o mestre Júlio de Lima)
