@@ -1,4 +1,4 @@
-Gerenciando melhor a documentação
+GERENCIANDO MELHOR A DOCUMENTAÇÃO DO PROJETO
 
 Hoje vamos falar sobre documentação.
 
