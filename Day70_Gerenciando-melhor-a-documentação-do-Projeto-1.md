@@ -22,13 +22,13 @@ BDD é uma técnica de DESENVOLVIMENTO, onde a comunicação é feita através d
 
 O vocabulário comum em BDD é o Gherkin, que é uma linguagem criada especialmente para descrições de comportamento. Ela tem a capacidade de remover detalhes da lógica de programação e focar no comportamento que uma funcionalidade deve ter.
 
-Principais palavras reservadas da Gherkin:
-- Dado. É a Preparação / É a Pré-condição
-- Quando. É a ação a ser realizada / É a Execução
+Principais palavras reservadas da Gherkin:<br>
+- Dado. É a Preparação / É a Pré-condição <br>
+- Quando. É a ação a ser realizada / É a Execução <br>
 - Então. É o Resultado Esperado / É a Validação do Quando
 
-Outras palavras reservadas auxiliares:
-- E. É um complemento do Dado, do Quando e/ou do Então
+Outras palavras reservadas auxiliares: <br>
+- E. É um complemento do Dado, do Quando e/ou do Então <br>
 - Mas. É uma exceção realizada por um outro sistema, por exemplo. É um desvio de fluxo. Algo não esperado.
 
 E para facilitar o uso do BDD e do da Gherkin, pode-se utilizar o Cucumber.
@@ -47,10 +47,10 @@ A especificação da solicitação do cliente será:
 Cenário: Cadastro Básico
 
 Dado que eu preencho o campo nome com "Janete Souza"<br>
-E seleciono no campo sexo a opção "Feminino"
-E preencho o campo email com "jana@uol.com.br"
-Quando clico em Cadastrar
-Então meu cadastro deve ocorrer com sucesso
+E seleciono no campo sexo a opção "Feminino" <br>
+E preencho o campo email com "jana@uol.com.br" <br>
+Quando clico em Cadastrar <br>
+Então meu cadastro deve ocorrer com sucesso <br>
 E é exibida a mensagem "Cadastro efetuado com sucesso!"
 
 Simples?
@@ -64,10 +64,10 @@ Como BDD é desenvolvimento guiado por comportamento, a ideia é escrever o cen�
 Reescrevendo o cenário acima, usando a técnica BDD:
 Obs: Tudo na primeira pessoa.
 
-Dado que meu nome é "Janete Souza"
-E sou do sexo "Feminino"
-E meu email é "jana@uol.com.br"
-Quando realizo o meu cadastro
+Dado que meu nome é "Janete Souza"<br>
+E sou do sexo "Feminino" <br>
+E meu email é "jana@uol.com.br" <br>
+Quando realizo o meu cadastro <br>
 Então sou autenticado automaticamente
 
 Nesse momento o objetivo não é automatizar teste e sim especificar para o desenvolvedor o que deve acontecer no sistema.
