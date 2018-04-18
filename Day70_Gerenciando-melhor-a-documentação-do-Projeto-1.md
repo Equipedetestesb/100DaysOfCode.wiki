@@ -83,28 +83,28 @@ Entra em cena o Cucumber.
 O Cucumber entende quais são as palavras reservadas do Gherkin e transforma isso em um método para automatizar a especificação.
 Ao rodar o cumcumber a especificação escrita acima, em BDD, será gerado o seguinte código em Ruby:
 
-Dado('que meu nome é {string}') do |nome|
-  pending
+Dado('que meu nome é {string}') do |nome|<br>
+  pending<br>
 end
 
-Dado('sou do sexo {string}') do |sexo|
-  pending
+Dado('sou do sexo {string}') do |sexo|<br>
+  pending<br>
 end
 
-Dado('meu email é {string}') do |email|
-  pending
+Dado('meu email é {string}') do |email|<br>
+  pending<br>
 end
 
-Quando('realizo o meu cadastro') do 
-  pending
+Quando('realizo o meu cadastro') do <br>
+  pending<br>
 end
 
-Então('sou autenticado automaticamente') do 
-  pending
+Então('sou autenticado automaticamente') do <br>
+  pending<br>
 end
 
 Agora é identificar os elementos na tela e montar os scripts de teste.
 Mas isso é um assunto para um próximo post.
 
-By Carlos Peçanha
+By Carlos Peçanha<br>
 Fonte: Curso Automação do Zero / mestre Fernando Papito
