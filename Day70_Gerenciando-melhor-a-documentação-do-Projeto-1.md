@@ -46,7 +46,7 @@ A especificação da solicitação do cliente será:
 
 Cenário: Cadastro Básico
 
-Dado que eu preencho o campo nome com "Janete Souza"
+Dado que eu preencho o campo nome com "Janete Souza"<br>
 E seleciono no campo sexo a opção "Feminino"
 E preencho o campo email com "jana@uol.com.br"
 Quando clico em Cadastrar
